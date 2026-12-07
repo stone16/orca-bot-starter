@@ -1,0 +1,29 @@
+# Runtime files
+.orca/
+.orca-state/
+bot.json
+sessions/
+transcripts/
+state/
+*.log
+*.sqlite*
+*.db
+
+# Local credentials
+.env
+.env.*
+credentials/
+secrets/
+credentials*.json
+service-account*.json
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Editor and OS files
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*~
