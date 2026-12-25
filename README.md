@@ -26,10 +26,9 @@
   - [模型路由](bots/orchestrator/memory/model-routing.md)：按角色选模型，实现和复审跨模型家族，低额度触发切换与熔断。
   - [记忆维护](bots/orchestrator/memory/memory-hygiene.md)：哪些该记，记在哪，怎么控制体积与定期机检。
 
-## 深度文章（即将发布）
+## 深度文章
 
-<!-- TODO(article-backfill): 文章上线后将下方博客主页占位替换为正式文章永久链接 -->
-- **多 Agent 并行与注意力治理实践（Coming soon）**：系统拆解 `A = T + O`、排队论 `ρ / (1 - ρ)` 下的审批积压、L0/L1/L2 打断分级、单一 Outbox 与确定性校验的实战复盘。文章目前备稿中，将在 [stometa.dev](https://stometa.dev) 发布，上线后在此回填永久链接。
+- [面向人类注意力的 Harness 工程：MiniMax Bunny 拆解与多 Agent 对照](https://stometa.dev/posts/minimax-bunny-attention-harness)：拆解 `A = T + O`、排队论 `ρ / (1 - ρ)` 下的审批积压、L0/L1/L2 打断分级、单一 Outbox 与确定性校验的多 Agent 并行实践对照。
 
 ## 目录
 

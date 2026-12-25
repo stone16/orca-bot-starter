@@ -74,5 +74,4 @@ L = ρ / (1 - ρ)
 
 ## 延伸阅读
 
-<!-- TODO(article-backfill): 文章上线后将下方博客主页占位替换为正式文章永久链接 -->
-- **深度复盘文章（Coming soon）**：关于注意力治理（`A = T + O`、排队论积压模型）与多 Agent 并行实践的完整长文正在备稿，将在 [stometa.dev](https://stometa.dev) 发布，上线后在此回填永久链接。
+- [面向人类注意力的 Harness 工程：MiniMax Bunny 拆解与多 Agent 对照](https://stometa.dev/posts/minimax-bunny-attention-harness)：本文背后的完整拆解与多 Agent 并行对照实践。
